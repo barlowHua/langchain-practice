@@ -49,8 +49,3 @@
 - 观察点：运行后要看什么。
 - 练习：自己改一版。
 - 验收：确认是否真的学会。
-
-旧版完整手册仍保留在：
-
-- `/Users/huayafei/langchain-learning-manual.md`
-- `/Users/huayafei/langchain-learning-workbook.md`

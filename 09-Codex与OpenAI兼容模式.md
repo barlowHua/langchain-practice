@@ -265,7 +265,7 @@ DeepSeek 官方说明 `deepseek-chat`、`deepseek-reasoner` 将在 2026-07-24 15
 给 Codex 的需求要明确目录、目标、验证方式。例如：
 
 ```text
-请按 /Users/huayafei/LangChain学习/03-工具与Agent.md 的说明，
+请按 LangChain学习/03-工具与Agent.md 的说明，
 在当前项目生成 src/04_tool_agent.py。
 运行时模型使用 src/settings.py 里的 get_chat_model，
 不要写死 DeepSeek provider，也不要要求 OpenAI 官方 API key。

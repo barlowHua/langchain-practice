@@ -1,0 +1,64 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Agent 生产质量闭环</title>
+  <desc id="desc">展示从测试集、开发、Trace、评估、上线监控到修复回归的质量闭环。</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7f8fb; }
+      .title { font: 700 34px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #18212f; }
+      .subtitle { font: 400 18px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #526070; }
+      .node-title { font: 700 19px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #172033; }
+      .node-desc { font: 400 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #475569; }
+      .box { stroke: #d6dce5; stroke-width: 1.5; rx: 18; }
+      .arrow { stroke: #64748b; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+      .center { font: 700 21px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1f2937; }
+    </style>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="1200" height="760"/>
+  <text x="70" y="64" class="title">Agent 生产质量闭环</text>
+  <text x="70" y="96" class="subtitle">Agent 上线不是“能跑就行”，而是要持续收集失败样本、评估、修复和防回归。</text>
+
+  <rect x="460" y="315" width="280" height="110" class="box" fill="#ffffff"/>
+  <text x="520" y="358" class="center">质量闭环核心</text>
+  <text x="505" y="390" class="node-desc">所有失败都要变成样本</text>
+  <text x="505" y="414" class="node-desc">所有修复都要能回归验证</text>
+
+  <rect x="470" y="145" width="260" height="100" class="box" fill="#e8f1ff"/>
+  <text x="535" y="183" class="node-title">Golden Set</text>
+  <text x="510" y="212" class="node-desc">典型问题、边界场景、反例</text>
+
+  <rect x="815" y="245" width="260" height="100" class="box" fill="#fff4df"/>
+  <text x="895" y="283" class="node-title">开发与变更</text>
+  <text x="855" y="312" class="node-desc">prompt、工具、图流程、模型</text>
+
+  <rect x="815" y="480" width="260" height="100" class="box" fill="#eaf7ef"/>
+  <text x="890" y="518" class="node-title">Trace 观测</text>
+  <text x="855" y="547" class="node-desc">消息、工具、参数、延迟、错误</text>
+
+  <rect x="470" y="605" width="260" height="100" class="box" fill="#f0edff"/>
+  <text x="555" y="643" class="node-title">评估</text>
+  <text x="510" y="672" class="node-desc">结构、事实、调用工具、风险</text>
+
+  <rect x="125" y="480" width="260" height="100" class="box" fill="#ffeceb"/>
+  <text x="205" y="518" class="node-title">线上监控</text>
+  <text x="165" y="547" class="node-desc">失败率、成本、用户反馈</text>
+
+  <rect x="125" y="245" width="260" height="100" class="box" fill="#e9f7f9"/>
+  <text x="205" y="283" class="node-title">修复沉淀</text>
+  <text x="165" y="312" class="node-desc">失败样本进入测试集</text>
+
+  <path d="M600 245 L600 315" class="arrow"/>
+  <path d="M730 195 C810 205, 850 225, 890 245" class="arrow"/>
+  <path d="M945 345 L945 480" class="arrow"/>
+  <path d="M815 530 C770 575, 725 610, 665 605" class="arrow"/>
+  <path d="M470 655 C400 635, 335 600, 275 580" class="arrow"/>
+  <path d="M255 480 L255 345" class="arrow"/>
+  <path d="M385 295 C425 255, 470 230, 530 245" class="arrow"/>
+  <path d="M600 425 L600 605" class="arrow"/>
+
+  <rect x="315" y="705" width="570" height="36" rx="12" fill="#ffffff" stroke="#d6dce5"/>
+  <text x="352" y="729" class="node-desc">目标：每次失败都能定位原因，每次修复都能防止同类问题再次出现。</text>
+</svg>
+

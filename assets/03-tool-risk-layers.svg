@@ -1,0 +1,59 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">工具风险分层</title>
+  <desc id="desc">展示低风险、中风险、高风险工具的示例和对应保护措施。</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7f8fb; }
+      .title { font: 700 34px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #18212f; }
+      .subtitle { font: 400 18px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #526070; }
+      .h { font: 700 24px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #172033; }
+      .body { font: 400 17px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #445166; }
+      .strong { font: 700 18px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #1f2937; }
+      .card { stroke: #d6dce5; stroke-width: 1.5; rx: 18; }
+      .arrow { stroke: #64748b; stroke-width: 3; marker-end: url(#arrowhead); }
+    </style>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="1200" height="760"/>
+  <text x="70" y="64" class="title">工具风险分层</text>
+  <text x="70" y="96" class="subtitle">工具越接近真实业务动作，越不能只靠 prompt 约束，必须把保护写进代码和流程。</text>
+
+  <rect x="90" y="160" width="310" height="420" class="card" fill="#eaf7ef"/>
+  <text x="125" y="205" class="h">低风险工具</text>
+  <text x="125" y="245" class="strong">示例</text>
+  <text x="125" y="278" class="body">查天气、计算折扣</text>
+  <text x="125" y="308" class="body">查公开文档、格式转换</text>
+  <text x="125" y="360" class="strong">保护措施</text>
+  <text x="125" y="393" class="body">参数类型清晰</text>
+  <text x="125" y="423" class="body">超时限制</text>
+  <text x="125" y="453" class="body">结果简洁</text>
+
+  <rect x="445" y="160" width="310" height="420" class="card" fill="#fff4df"/>
+  <text x="480" y="205" class="h">中风险工具</text>
+  <text x="480" y="245" class="strong">示例</text>
+  <text x="480" y="278" class="body">查订单、查用户资料</text>
+  <text x="480" y="308" class="body">生成报表、访问内部 API</text>
+  <text x="480" y="360" class="strong">保护措施</text>
+  <text x="480" y="393" class="body">用户身份校验</text>
+  <text x="480" y="423" class="body">字段脱敏</text>
+  <text x="480" y="453" class="body">审计日志</text>
+
+  <rect x="800" y="160" width="310" height="420" class="card" fill="#ffeceb"/>
+  <text x="835" y="205" class="h">高风险工具</text>
+  <text x="835" y="245" class="strong">示例</text>
+  <text x="835" y="278" class="body">发邮件、退款</text>
+  <text x="835" y="308" class="body">删数据、改库存、执行命令</text>
+  <text x="835" y="360" class="strong">保护措施</text>
+  <text x="835" y="393" class="body">人工确认</text>
+  <text x="835" y="423" class="body">白名单和强校验</text>
+  <text x="835" y="453" class="body">回滚或补偿策略</text>
+
+  <line x1="402" y1="370" x2="442" y2="370" class="arrow"/>
+  <line x1="757" y1="370" x2="797" y2="370" class="arrow"/>
+
+  <rect x="220" y="635" width="760" height="58" rx="16" fill="#ffffff" stroke="#d6dce5"/>
+  <text x="270" y="672" class="strong">原则：模型可以建议动作，但高风险动作的最终执行权必须由确定性代码和人审控制。</text>
+</svg>
+

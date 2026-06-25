@@ -1,0 +1,74 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">LangGraph 工作流思维</title>
+  <desc id="desc">展示客服流程如何拆成 State、Node、Edge 和 Conditional Edge。</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7f8fb; }
+      .title { font: 700 34px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #18212f; }
+      .subtitle { font: 400 18px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #526070; }
+      .node-title { font: 700 18px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #172033; }
+      .node-desc { font: 400 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #475569; }
+      .state { font: 600 15px ui-monospace, SFMono-Regular, Menlo, monospace; fill: #334155; }
+      .box { stroke: #d6dce5; stroke-width: 1.5; rx: 16; }
+      .arrow { stroke: #64748b; stroke-width: 3; fill: none; marker-end: url(#arrowhead); }
+      .label { font: 700 14px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #334155; }
+    </style>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="1200" height="760"/>
+  <text x="70" y="64" class="title">LangGraph 工作流思维</text>
+  <text x="70" y="96" class="subtitle">把业务拆成可测试的节点，通过共享 State 和条件边控制流程，而不是完全交给模型自由发挥。</text>
+
+  <rect x="70" y="165" width="270" height="430" class="box" fill="#ffffff"/>
+  <text x="105" y="205" class="node-title">共享 State</text>
+  <text x="105" y="245" class="state">question: str</text>
+  <text x="105" y="278" class="state">category: str</text>
+  <text x="105" y="311" class="state">confidence: float</text>
+  <text x="105" y="344" class="state">search_results: list</text>
+  <text x="105" y="377" class="state">draft: str</text>
+  <text x="105" y="410" class="state">needs_review: bool</text>
+  <text x="105" y="470" class="node-desc">节点读取 State，返回字段更新。</text>
+  <text x="105" y="500" class="node-desc">路由函数根据 State 选择下一步。</text>
+
+  <rect x="430" y="150" width="150" height="76" class="box" fill="#e8f1ff"/>
+  <text x="477" y="181" class="node-title">START</text>
+  <text x="462" y="207" class="node-desc">用户问题进入</text>
+
+  <rect x="430" y="285" width="180" height="92" class="box" fill="#fff4df"/>
+  <text x="470" y="320" class="node-title">Classify</text>
+  <text x="458" y="347" class="node-desc">LLM 或规则分类</text>
+
+  <rect x="710" y="180" width="190" height="92" class="box" fill="#eaf7ef"/>
+  <text x="765" y="215" class="node-title">Refund</text>
+  <text x="742" y="242" class="node-desc">退款流程 / 人审</text>
+
+  <rect x="710" y="330" width="190" height="92" class="box" fill="#f0edff"/>
+  <text x="754" y="365" class="node-title">Technical</text>
+  <text x="738" y="392" class="node-desc">检索文档 / 草拟回复</text>
+
+  <rect x="710" y="480" width="190" height="92" class="box" fill="#e9f7f9"/>
+  <text x="765" y="515" class="node-title">General</text>
+  <text x="738" y="542" class="node-desc">补充信息 / 通用回复</text>
+
+  <rect x="985" y="330" width="150" height="92" class="box" fill="#ffeceb"/>
+  <text x="1030" y="365" class="node-title">END</text>
+  <text x="1018" y="392" class="node-desc">输出结果</text>
+
+  <path d="M505 226 L510 285" class="arrow"/>
+  <path d="M610 322 C660 280, 680 240, 710 226" class="arrow"/>
+  <path d="M610 340 L710 370" class="arrow"/>
+  <path d="M610 360 C665 430, 680 505, 710 526" class="arrow"/>
+  <path d="M900 226 C950 245, 985 300, 1038 330" class="arrow"/>
+  <path d="M900 376 L985 376" class="arrow"/>
+  <path d="M900 526 C950 505, 985 450, 1038 422" class="arrow"/>
+
+  <text x="640" y="257" class="label">category=refund</text>
+  <text x="635" y="346" class="label">category=technical</text>
+  <text x="638" y="460" class="label">category=general</text>
+
+  <rect x="430" y="640" width="705" height="58" rx="16" fill="#ffffff" stroke="#d6dce5"/>
+  <text x="465" y="676" class="node-title">核心理念：LLM 负责理解和生成，LangGraph 负责流程边界和状态转移。</text>
+</svg>
+

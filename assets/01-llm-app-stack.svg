@@ -1,0 +1,57 @@
+<svg width="1200" height="760" viewBox="0 0 1200 760" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">LLM 应用六层架构</title>
+  <desc id="desc">展示从 Model、Prompt、Tool、Agent、Graph 到 Eval Observability Guardrails 的分层关系。</desc>
+  <defs>
+    <style>
+      .bg { fill: #f7f8fb; }
+      .title { font: 700 34px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #18212f; }
+      .subtitle { font: 400 18px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #526070; }
+      .layer-title { font: 700 22px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #172033; }
+      .layer-desc { font: 400 16px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #465364; }
+      .note { font: 600 16px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #2c3747; }
+      .arrow { stroke: #7b8794; stroke-width: 2.5; marker-end: url(#arrowhead); }
+      .card { stroke: #d6dce5; stroke-width: 1.5; rx: 14; }
+    </style>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M2,2 L10,6 L2,10 Z" fill="#7b8794"/>
+    </marker>
+  </defs>
+  <rect class="bg" width="1200" height="760"/>
+  <text x="70" y="64" class="title">LLM 应用六层架构</text>
+  <text x="70" y="96" class="subtitle">从“模型能回答”到“系统可落地”，需要逐层补齐上下文、行动、流程和质量保障。</text>
+
+  <rect x="80" y="140" width="1040" height="78" class="card" fill="#e8f1ff"/>
+  <text x="110" y="172" class="layer-title">第 6 层：Eval / Observability / Guardrails</text>
+  <text x="110" y="199" class="layer-desc">测试集、trace、质量评估、权限、安全边界、成本控制。目标：可上线、可复盘、可回归。</text>
+
+  <rect x="80" y="245" width="1040" height="78" class="card" fill="#eaf7ef"/>
+  <text x="110" y="277" class="layer-title">第 5 层：Graph / Workflow</text>
+  <text x="110" y="304" class="layer-desc">用 State、Node、Edge、Conditional Edge 控制复杂流程。目标：可控、可恢复、可测试。</text>
+
+  <rect x="80" y="350" width="1040" height="78" class="card" fill="#fff4df"/>
+  <text x="110" y="382" class="layer-title">第 4 层：Agent</text>
+  <text x="110" y="409" class="layer-desc">模型在“判断 -> 调工具 -> 看结果 -> 再判断”中循环。目标：让模型能动态完成任务。</text>
+
+  <rect x="80" y="455" width="1040" height="78" class="card" fill="#f0edff"/>
+  <text x="110" y="487" class="layer-title">第 3 层：Tool</text>
+  <text x="110" y="514" class="layer-desc">搜索、数据库、HTTP API、文件、计算函数。目标：让模型能访问外部世界并执行动作。</text>
+
+  <rect x="80" y="560" width="1040" height="78" class="card" fill="#e9f7f9"/>
+  <text x="110" y="592" class="layer-title">第 2 层：Message / Prompt</text>
+  <text x="110" y="619" class="layer-desc">系统规则、用户输入、历史消息、工具结果。目标：把正确上下文送到模型面前。</text>
+
+  <rect x="80" y="665" width="1040" height="60" class="card" fill="#ffeceb"/>
+  <text x="110" y="701" class="layer-title">第 1 层：Model</text>
+  <text x="310" y="701" class="layer-desc">理解、推理、生成。它是核心能力，但不是完整应用。</text>
+
+  <line x1="600" y1="235" x2="600" y2="245" class="arrow"/>
+  <line x1="600" y1="340" x2="600" y2="350" class="arrow"/>
+  <line x1="600" y1="445" x2="600" y2="455" class="arrow"/>
+  <line x1="600" y1="550" x2="600" y2="560" class="arrow"/>
+  <line x1="600" y1="655" x2="600" y2="665" class="arrow"/>
+
+  <rect x="840" y="44" width="280" height="62" rx="12" fill="#ffffff" stroke="#d6dce5"/>
+  <text x="865" y="70" class="note">学习顺序</text>
+  <text x="865" y="94" class="layer-desc">先跑通底层，再补控制与质量</text>
+</svg>
+
